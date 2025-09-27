@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3 uid="uid://ckudr8chj1kgo"]
+
+[ext_resource type="Texture2D" uid="uid://cknb4we3f76vj" path="res://Sprites/Player.png" id="1_4flbx"]
+
+[node name="Player" type="Sprite2D"]
+texture = ExtResource("1_4flbx")
+
+[node name="Player" type="Sprite2D" parent="."]
+position = Vector2(-65, 3)
+scale = Vector2(0.665, 0.665)
+texture = ExtResource("1_4flbx")
+
+[node name="Player2" type="Sprite2D" parent="."]
+position = Vector2(65, 3)
+scale = Vector2(0.665, 0.665)
+texture = ExtResource("1_4flbx")
+
+[node name="Player3" type="Sprite2D" parent="."]
+position = Vector2(-45.999996, -56.999996)
+rotation = -0.810478
+scale = Vector2(0.3523807, 0.3523807)
+texture = ExtResource("1_4flbx")
+
+[node name="Player4" type="Sprite2D" parent="."]
+position = Vector2(40, -54.999996)
+rotation = 0.71915406
+scale = Vector2(0.3523807, 0.3523807)
+texture = ExtResource("1_4flbx")
+
+[node name="Player5" type="Sprite2D" parent="."]
+position = Vector2(-47.240467, 57.597057)
+rotation = -2.287962
+scale = Vector2(0.3523807, 0.3523807)
+texture = ExtResource("1_4flbx")
+
+[node name="Player6" type="Sprite2D" parent="."]
+position = Vector2(38.75953, 59.597065)
+rotation = -3.8778658
+scale = Vector2(0.3523807, 0.3523807)
+texture = ExtResource("1_4flbx")
